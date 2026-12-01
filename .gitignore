@@ -158,8 +158,5 @@ __pycache__/
 inputs/
 
 # Advent of Code personal puzzle inputs
-**/input.txt
-**/input_[0-9]*.txt
-**/input[0-9]*.txt
-**/Input[0-9]*.txt
+**/*[Ii][Nn][Pp][Uu][Tt]*
 **/*_real.txt

@@ -18,7 +18,7 @@
    PROJECT SPECIFIC INCLUDES
    ============================ */
 #include "utils.h"
-#include "inputFiles.h"
+#include "puzzle_paths.h"
 
 /**
  * Printing a nice header with the current advent of code year
