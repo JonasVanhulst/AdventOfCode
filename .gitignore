@@ -157,6 +157,9 @@ __pycache__/
 .ruff_cache/
 inputs/
 
-# Advent of Code personal puzzle inputs
+# Advent of Code inputs, examples, and sample data
 **/*[Ii][Nn][Pp][Uu][Tt]*
+**/*[Ee][Xx][Aa][Mm][Pp][Ll][Ee]*
+**/*[Ss][Aa][Mm][Pp][Ll][Ee]*
 **/*_real.txt
+**/*_test.txt
