@@ -150,14 +150,15 @@ Thumbs.db
 *.swp
 *.swo
 
-
+# Python virtual environments
 .venv/
 __pycache__/
 .pytest_cache/
 .ruff_cache/
-inputs/
+
 
 # Advent of Code inputs, examples, and sample data
+inputs/
 **/*[Ii][Nn][Pp][Uu][Tt]*
 **/*[Ee][Xx][Aa][Mm][Pp][Ll][Ee]*
 **/*[Ss][Aa][Mm][Pp][Ll][Ee]*
