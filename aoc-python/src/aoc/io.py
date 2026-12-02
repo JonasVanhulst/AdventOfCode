@@ -1,4 +1,5 @@
-"""General helper functions for puzzels to read their input files. """
+"""General helper functions for puzzels to read their input files."""
+
 from __future__ import annotations
 
 import re
