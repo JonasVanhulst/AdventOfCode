@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/year-2026-c0392b?style=for-the-badge&logo=adventofcode&logoColor=white" alt="year">
-  <img src="https://img.shields.io/badge/stars-4%2F50-ffd45e?style=for-the-badge&logo=starship&logoColor=white" alt="stars">
+  <img src="https://img.shields.io/badge/stars-6%2F50-ffd45e?style=for-the-badge&logo=starship&logoColor=white" alt="stars">
   <img src="https://img.shields.io/badge/hot%20chocolate-unlimited-8b5a3c?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="hot chocolate">
   <img src="https://img.shields.io/badge/coziness-100%25-2e8b57?style=for-the-badge" alt="coziness">
 </p>
@@ -63,13 +63,13 @@ Every door that's open earns a star. The fuller the calendar, the cozier the hou
 
 |  | | | | |
 |:---:|:---:|:---:|:---:|:---:|
-| 🌟 **1** | 🌟 **2** | 🎁 **3** | 🎁 **4** | 🎁 **5** |
+| 🌟 **1** | 🌟 **2** | 🌟 **3** | 🎁 **4** | 🎁 **5** |
 | 🎁 **6** | 🎁 **7** | 🎁 **8** | 🎁 **9** | 🎁 **10** |
 | 🎁 **11** | 🎁 **12** | 🎁 **13** | 🎁 **14** | 🎁 **15** |
 | 🎁 **16** | 🎁 **17** | 🎁 **18** | 🎁 **19** | 🎁 **20** |
 | 🎁 **21** | 🎁 **22** | 🎁 **23** | 🎁 **24** | 🎄 **25** |
 
-> 💡 **Tip:** replace 🎁 with ⭐ (part 1) or 🌟 (parts 1 + 2) once you've solved a day.
+> 💡 **Replace:** 🎁 with ⭐ (part 1) or 🌟 (parts 1 + 2) once a day is solved.
 
 ### 📜 The gift list
 
@@ -77,6 +77,7 @@ Every door that's open earns a star. The fuller the calendar, the cozier the hou
 |:---:|:-------|:------:|:------:|:--------:|
 | 01 | Dusty Shed | ⭐ | ⭐ | [🎄](day01) |
 | 02 | Fulminating Farmland | ⭐ | ⭐ | [🎄](day02) |
+| 03 | Foggy Forest | ⭐ | ⭐ | [🎄](day03) |
 
 
 <p align="center"><sub>🔔 &nbsp; ･ ｡ﾟ☆ &nbsp; ❄️ &nbsp; ･ ｡ﾟ☆ &nbsp; 🔔</sub></p>
