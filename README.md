@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/year-2026-c0392b?style=for-the-badge&logo=adventofcode&logoColor=white" alt="year">
-  <img src="https://img.shields.io/badge/stars-12/24-ffd45e?style=for-the-badge&logo=starship&logoColor=white" alt="stars">
+  <img src="https://img.shields.io/badge/stars-13/24-ffd45e?style=for-the-badge&logo=starship&logoColor=white" alt="stars">
   <img src="https://img.shields.io/badge/hot%20chocolate-unlimited-8b5a3c?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="hot chocolate">
   <img src="https://img.shields.io/badge/coziness-100%25-2e8b57?style=for-the-badge" alt="coziness">
 </p>
@@ -64,7 +64,7 @@ Every door that's open earns a star. The fuller the calendar, the cozier the hou
 |  | | | | |
 |:---:|:---:|:---:|:---:|:---:|
 | 🌟 **1** | 🌟 **2** | 🌟 **3** | 🌟 **4** | 🌟 **5** |
-| 🌟 **6** | 🎁 **7** | 🎁 **8** | 🎁 **9** | 🎁 **10** |
+| 🌟 **6** | ⭐ **7** | 🎁 **8** | 🎁 **9** | 🎁 **10** |
 | 🎁 **11** | 🎁 **12** | 🎄 |
 
 > 💡 **Replace:** 🎁 with ⭐ (part 1) or 🌟 (parts 1 + 2) once a day is solved.
@@ -79,6 +79,7 @@ Every door that's open earns a star. The fuller the calendar, the cozier the hou
 | 04 | Perilous Pier | ⭐ | ⭐ | [🎄](/aoc-python/src/aoc/y2026/day04.py) |
 | 05 | Rhythmic Factory | ⭐ | ⭐ | [🎄](/aoc-python/src/aoc/y2026/day05.py) |
 | 06 | Obscured Airfield | ⭐ | ⭐ | [🎄](/aoc-python/src/aoc/y2026/day06.py) |
+| 07 | Lava Flows | ⭐ | 🎁 | [🎄](/aoc-python/src/aoc/y2026/day07.py) |
 
 <p align="center"><sub>🔔 &nbsp; ･ ｡ﾟ☆ &nbsp; ❄️ &nbsp; ･ ｡ﾟ☆ &nbsp; 🔔</sub></p>
 
