@@ -81,6 +81,7 @@ Every door that's open earns a star. The fuller the calendar, the cozier the hou
 | 06 | Obscured Airfield | ⭐ | ⭐ | [🎄](/aoc-python/src/aoc/y2026/day06.py) |
 | 07 | Lava Flows | ⭐ | 🎁 | [🎄](/aoc-python/src/aoc/y2026/day07.py) |
 | 08 | Word Pass | ⭐ | ⭐ | [🎄](/aoc-python/src/aoc/y2026/day08.py) |
+| 11 | Sprawling Warehouse | ⭐ | 🎁 | [🎄](/aoc-python/src/aoc/y2026/day11.py) |
 <p align="center"><sub>🔔 &nbsp; ･ ｡ﾟ☆ &nbsp; ❄️ &nbsp; ･ ｡ﾟ☆ &nbsp; 🔔</sub></p>
 
 
